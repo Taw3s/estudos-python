@@ -1,0 +1,88 @@
+# ==========================================================================
+# Repositório PÚBLICO. Tudo que for commitado fica visível e continua
+# recuperável no histórico mesmo depois de apagado.
+# ==========================================================================
+
+# --- Credenciais e segredos -----------------------------------------------
+# Chaves de API (Omie: app_key / app_secret), senhas e tokens NUNCA entram
+# no código. Coloque-as em um arquivo .env, que é ignorado abaixo.
+.env
+.env.*
+*.env
+secrets.*
+credentials.*
+config.ini
+settings.local.py
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+.netrc
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Ambientes virtuais ---------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# --- Ferramentas e testes -------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Configuração local de ferramentas ------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Dados de trabalho ----------------------------------------------------
+# Relatórios exportados do ERP podem conter dados de clientes e fornecedores.
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite3
+
+# --- Temporários e backups ------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.log
+
+# --- Compactados de trabalho ----------------------------------------------
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# --- Cópias duplicadas do Windows -----------------------------------------
+* - Copia.*
+* - Copy.*
+*- Cópia.*
+
+# --- Lixo de sistema operacional ------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store

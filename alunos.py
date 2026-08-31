@@ -18,8 +18,7 @@ print('Existem', cont, 'notas na lista')
 print('A média das notas é:', media)
 
 if media >= 7.0:
-       print('Aluno APROVADO')
-       
-elif media <7.0:
-     |
-     print('Aluno REPROVADO')
+    print('Aluno APROVADO')
+
+else:   #Se a média não for maior ou igual a 7.0, só resta o caso de ser menor
+    print('Aluno REPROVADO')
