@@ -1,19 +1,19 @@
-# Estudos em Python — Sistemas de Informação
+# Estudos em Python — Engenharia de Software
 
 Exercícios de lógica de programação em Python, feitos durante a graduação em
-Sistemas de Informação. Cada arquivo resolve um problema pequeno e isolado, com
+Engenharia de Software. Cada arquivo resolve um problema pequeno e isolado, com
 comentários explicando o raciocínio linha a linha.
 
 ## Por que este repositório existe
 
-Trabalho com operação de ERP (Omie) na área de estoque, ordens de produção e
-emissão fiscal. Boa parte do que faço no dia a dia é conferência: somar valores,
+Trabalhei com operação de ERP (Omie) na área de estoque, ordens de produção e
+emissão fiscal. Boa parte do que eu fazia no dia a dia era conferência: somar valores,
 localizar o maior item de uma lista, filtrar registros por critério, calcular médias
 e validar se um lançamento fecha. São exatamente as operações que estes exercícios
 treinam de forma isolada.
 
 O objetivo do repositório é registrar essa base de lógica em código legível — o
-passo anterior a automatizar em Python as rotinas que hoje faço manualmente no ERP.
+passo anterior a automatizar em Python as rotinas que eu fazia manualmente no ERP.
 
 Os comentários são propositalmente detalhados: o repositório serve também como
 material de revisão.
